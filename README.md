@@ -1,10 +1,10 @@
 # Sprint-5-Aplicativos-moveis
 # Testes de Aplicativos Moveis
 
-## Descricao
+## Descrição
 
 Este projeto tem como objetivo o estudo e a pratica de testes de
-aplicativos moveis. O conteudo aborda a execucao de testes em
+aplicativos moveis. O conteudo aborda a execução de testes em
 emuladores por meio do Android Studio e em dispositivos fisicos
 reais, incluindo uma introducao aos principais sistemas operacionais
 mobile e suas particularidades no contexto de testes.
@@ -15,17 +15,15 @@ mobile e suas particularidades no contexto de testes.
 
 O Android e um sistema operacional mobile de codigo aberto,
 desenvolvido e mantido pelo Google. Por ser open-source, permite
-uma grande variedade de dispositivos, fabricantes e configuracoes de
-hardware. Seus aplicativos sao desenvolvidos principalmente em Java
-e Kotlin.
+uma grande variedade de dispositivos, fabricantes e configurações de
+hardware.
 
 ### iOS
 
 O iOS e um sistema operacional mobile de codigo fechado, desenvolvido
 pela Apple e exclusivo de seus dispositivos. Por ser limitado a uma
 linha restrita de aparelhos, oferece maior padronizacao de hardware e
-software. Seus aplicativos sao desenvolvidos principalmente em Swift
-e Objective-C.
+software.
 
 ### Principais Diferencas
 
