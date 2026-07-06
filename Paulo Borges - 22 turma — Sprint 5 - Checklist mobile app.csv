@@ -1,0 +1,21 @@
+Checklist e resultados de teste do aplicativo móvel Urban Lunch,,,
+,,,
+#,Descrição,Status,Link do relatório de bug
+1,O mapa mostra os pontos de coleta,APROVADO,
+2,É possivel selecionar os restaurantes no mapa,Aprovado,
+3,É possivel cancelar a seleção ao tocar duas vezes no restaurante,Aprovado,
+4,A lista suspensa funciona e mostra o restaurante escolhido,Aprovado,
+5,Tocar no nome do prato ou na seta leva aos detalhes do prato,Aprovado,
+6,"Os botoes ""+"" e ""-"" adicionam e removem itens da lista",Aprovado,
+7,O botão avançar do rodapé fica inativo se nenhum prato for adicionado,Aprovado,
+8,É possivel rolar a lista de pedidos caso ela seja muito grande,Aprovado,
+9,O preço da entrega é exibido na conta,Reprovado,https://pauloborges091.atlassian.net/browse/TS5-1
+10,Ao pedir uma lista grande de comidas o valor e o tempo de entrega aparecem normalmente,Reprovado,https://pauloborges091.atlassian.net/browse/TS5-2
+11,O nome dos restaurantes aparece em portugues,Reprovado,https://pauloborges091.atlassian.net/browse/TS5-3
+12,"Na tela de confirmação do pedido, a quantidade de um prato especifico aparece em cinza e em uma fonte menor",Reprovado,https://pauloborges091.atlassian.net/browse/TS5-4
+13,O tick de confirmado aparece na localização do mapa ao finalizar a entrega,Reprovado,https://pauloborges091.atlassian.net/browse/TS5-5
+14,"A descrição dos produtos de ""The aroma lane"" tem um bug grafico no nome do restaurante",Reprovado,https://pauloborges091.atlassian.net/browse/TS5-6
+15,"Quando o temporizador termina no final do pedido há uma mudança de tela para ""pedido foi entregue""",Aprovado,
+16,Ao finalizar o pedido a tela de satisfação aparece,Aprovado,
+17,Ao clicar em um dos rostos da tela de satisfação ilumina ele,Aprovado,
+18,Ao clicar no rosto iluminado novamente na tela de satisfação confirma a opção,Aprovado,
